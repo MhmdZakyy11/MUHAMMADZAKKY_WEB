@@ -10,7 +10,7 @@
         {{ session('success') }}
     </div>
     @endif
-    <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+    <div class="card-header bg-secondary text-white d-flex justify-content-between align-items-center">
         <h5 class="mb-0">Daftar Barang</h5>
         <a href="{{ route('barang.create') }}" class="btn btn-light btn-sm">
             Tambah Barang
